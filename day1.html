@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .box {
+            width: 300px;
+            background-color: aliceblue;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        h2 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: #333;
+        }
+        input {
+            width: 90%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            padding: 10px 20px;
+            color: white;
+            background-color: brown;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h2>ENTER YOUR NAME</h2>
+        <input type="text" id="nameInput">
+
+        <h2>DEPARTMENT</h2>
+        <input type="text" id="deptInput">
+
+        <h2>CLASS</h2>
+        <input type="text" id="classInput">
+
+        <button onclick="getready()">Submit</button>
+    </div>
+
+    <script>
+        function getready() {
+            console.log("Name:", document.getElementById("nameInput").value);
+            console.log("Department:", document.getElementById("deptInput").value);
+            console.log("Class:", document.getElementById("classInput").value);
+            console.log("Successfully submitted");
+        }
+    </script>
+
+</body>
+</html>
